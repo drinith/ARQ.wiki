@@ -8,4 +8,6 @@ Os programas no repositório abordam as soluções de hash table (table a de dis
 
 Usei a estrutura de dispersão alocando em caso de colisões um próximo espaço de registro vazio. Fiz alguns testes diferentes classes , sendo a classe TesteHashList a que mais avancei com a funcionalidade da criação do arquivo hash. Criei classes para leitura e a classe que mais avancei foi a TesteLeHash .
 
+Até o momento criei as classes TesteHashSegundo, TesteLeHashSegundo e Primo, essas classes fazem manipulação dos registros e criação do arquivo de hash utilização mais manipulação somente em disco, acrescentei uma classe para manipular primos buscando o mais próximo para aprimorar o algoritmo, melhorando o espalhamento.
+
 
